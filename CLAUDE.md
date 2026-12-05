@@ -1,5 +1,7 @@
 # MA — Claude Code doctrine (seed)
 
+> **RETIRED 2026-12-05 — do not build here.** By operator ruling, the MA revamp is built in the private repo `vap-ops/PRC---MA`; the live MA system until cutover is the existing AppSheet app. This repo (ADR 0001, 2026-08-16) was never built and is kept read-only for history. GitHub repo archived.
+
 Pre-bootstrap seed. The full doctrine ships with bootstrap step 4 (ADR 0001 §Bootstrap). Until then, the rules below are already binding.
 
 ## What this project is
