@@ -1,6 +1,6 @@
 # ADR 0001 — Founding architecture: repo, database, CI/CD, and multi-developer Claude Code setup
 
-- **Status:** Accepted (operator, 2026-08-16)
+- **Status:** Superseded 2026-12-05 — MA revamp moved to vap-ops/PRC---MA (operator ruling)
 - **Date:** 2026-08-16
 - **Deciders:** Operator + Claude Code (adversarial research workflow: 3 stack advocates → weighted judge → 2 skeptic verification agents; 10 agents, web-verified against primary sources)
 
